@@ -6,3 +6,11 @@
 //
 
 import Foundation
+
+struct Place: Identifiable, Codable {
+    var id = UUID()
+    var name: String
+    var description: String
+    var location: String
+    var imagePath: String? = nil
+}
